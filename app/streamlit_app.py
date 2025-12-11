@@ -31,8 +31,6 @@ client = MlflowClient(tracking_uri=MLFLOW_URI)
 # processed CSV path options (use whichever exists)
 POSSIBLE_PROC_PATHS = [
     r"D:\Internships\Labmintex\projects to submit by me\Real Estate Analysis\data\india_housing_prices_cleaned_with_targets.csv",
-    "/mnt/data/india_housing_prices_cleaned_with_targets.csv",
-    "data/processed/india_housing_prices_cleaned_with_targets.csv",
     "data/india_housing_prices_cleaned_with_targets.csv",
 ]
 
