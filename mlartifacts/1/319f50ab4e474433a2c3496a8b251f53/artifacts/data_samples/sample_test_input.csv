@@ -1,0 +1,21 @@
+Price_per_SqFt,Size_in_SqFt,BHK,Age_of_Property,amenities_count,school_hospital_score,is_furnished,has_parking,is_ready_to_move,City,Property_Type,Furnished_Status,Owner_Type
+0.14,3046,1,14,2,17,0,0,1,Bhubaneswar,Independent House,Semi-furnished,Owner
+0.14,1337,2,15,2,13,1,0,1,Amritsar,Villa,Furnished,Owner
+0.01,3186,1,35,3,16,1,0,1,Vijayawada,Independent House,Furnished,Broker
+0.06,1307,2,16,5,17,0,0,1,Ranchi,Apartment,Unfurnished,Owner
+0.04,4961,2,6,2,12,0,0,0,Bangalore,Apartment,Unfurnished,Owner
+0.02,4385,2,33,2,7,1,0,0,Haridwar,Independent House,Furnished,Broker
+0.05,4184,5,22,2,16,0,0,1,Indore,Apartment,Semi-furnished,Builder
+0.07,4645,2,30,2,9,0,0,1,Ahmedabad,Apartment,Semi-furnished,Owner
+0.02,2470,3,4,1,6,0,0,1,Bilaspur,Independent House,Semi-furnished,Builder
+0.15,2925,4,21,4,17,1,0,1,Ludhiana,Villa,Furnished,Builder
+0.61,727,2,11,3,10,1,0,1,Coimbatore,Villa,Furnished,Broker
+0.11,1936,2,7,5,11,0,0,0,Nagpur,Independent House,Semi-furnished,Owner
+0.22,2277,4,20,3,10,0,0,0,Warangal,Independent House,Unfurnished,Owner
+0.33,1477,1,19,3,11,0,0,0,Ahmedabad,Apartment,Semi-furnished,Owner
+0.09,3542,4,28,3,11,0,0,1,Durgapur,Apartment,Semi-furnished,Broker
+0.16,3092,3,35,5,5,0,0,1,Bhopal,Independent House,Semi-furnished,Owner
+0.0,3469,3,17,3,18,0,0,0,Vishakhapatnam,Villa,Unfurnished,Broker
+0.02,4016,4,5,2,11,1,0,0,Haridwar,Independent House,Furnished,Broker
+0.4,1063,4,10,5,15,0,0,1,Haridwar,Villa,Semi-furnished,Owner
+0.08,1930,2,34,3,10,0,0,0,Bangalore,Apartment,Unfurnished,Builder
